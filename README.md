@@ -48,10 +48,14 @@ using modular programming and JSON data storage.
 - Gain professional experience in software development
 - Contribute to collaborative software projects
 
-## 📫 Contact
 
-- GitHub: [abdullahturay47](https://github.com/abdullahturay47)
-- Open to internship opportunities
+## 📫 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-turay-74277644b/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdullahturay47)
+
+Open to internship and software development opportunities.
 
 ---
 ⭐ Always learning, building and improving.
